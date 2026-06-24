@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - Create Your Account</title>
+    <link rel="stylesheet" href="styles.css?v=2025">
+</head>
+<body>
+    <div class="page-wrapper">
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-icon">SB</div>
+                    <span>SecureBank</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="container signup-container">
+                <div class="signup-header">
+                    <h1>Create Account</h1>
+                    <p>Join SecureBank today</p>
+                </div>
+
+                <form action="signup.jsp" method="post">
+                    <div class="form-group">
+                        <label for="username">Username</label>
+                        <input type="text" id="username" name="username" placeholder="Choose a unique username" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <input type="password" id="password" name="password" placeholder="Create a strong password" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="confirm">Confirm Password</label>
+                        <input type="password" id="confirm" name="confirm" placeholder="Re-enter your password" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="branch">Select Branch</label>
+                        <select id="branch" name="branchid" required>
+                            <option value="">-- Choose a branch --</option>
+                            <option value="1">Andheri Branch</option>
+                            <option value="2">Borivali Branch</option>
+                        </select>
+                    </div>
+
+                    <input type="submit" value="Sign Up">
+                </form>
+
+                <p class="login-link">
+                    Already have an account? <a href="login.html">Sign in here</a>
+                </p>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>About Us</h4>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Press</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Security</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SecureBank. All rights reserved. | Protecting your financial security.</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
